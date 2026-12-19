@@ -60,13 +60,13 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" width="720" alt="tangmingze798 的 GitHub 数据：6 个仓库、2 个星标、1 位关注者、0 个 fork（2026-12-19 快照）">
+    <img src="assets/stats-light.svg" width="720" alt="tangmingze798 的 GitHub 数据：7 个仓库、2 个星标、1 位关注者、0 个 fork（2026-12-19 快照）">
   </picture>
 </p>
 
 <p>
   <img src="https://img.shields.io/github/followers/tangmingze798?style=flat&label=followers&color=0071E3" alt="GitHub followers">
-  <img src="https://img.shields.io/github/repos/tangmingze798?style=flat&label=repos&color=AF52DE" alt="GitHub repositories">
+  <img src="https://img.shields.io/github/stars/tangmingze798?style=flat&label=stars&color=FF9500" alt="Total stars earned">
   <img src="https://img.shields.io/github/license/tangmingze798/frok-one?style=flat&label=license&color=34C759" alt="License: MIT">
 </p>
 
